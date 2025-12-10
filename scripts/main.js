@@ -1,0 +1,11 @@
+let image_arr = ["img1.jpg", "img2.jpg","img3.jpg","img4.jpg","img5.jpg","img6.jpg","img7.jpg","img8.jpg","img9.jpg","img10.jpg","img11.jpg","img12.jpg"];
+let index =0;
+let interval = document.getElementById("start");
+let pictures = document.getElementById("pic");
+    interval.addEventListener("click",function(){
+        setInterval(function(){
+            index = (index + 1) % image_arr.length;
+            pictures.src = image_arr[index];
+        }, 4000);
+    });
+
